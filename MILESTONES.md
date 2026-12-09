@@ -1,3 +1,4 @@
 - Milestone 1: Completed and verified for `mitmproxy-api-sentinel`.
 - Milestone 2: Completed and verified for `mitmproxy-api-sentinel`.
 - Milestone 3: Completed and verified for `mitmproxy-api-sentinel`.
+- Milestone 4: Completed and verified for `mitmproxy-api-sentinel`.
